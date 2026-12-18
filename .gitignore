@@ -6,3 +6,12 @@ Fotos_Extraidas_HD.rar
 # Python-generated files
 __pycache__/
 *.py[cod]
+
+# Node / Vite build outputs
+node_modules/
+dist/
+.vite/
+*.local
+
+# Local tooling runtime
+.github/modernize/
