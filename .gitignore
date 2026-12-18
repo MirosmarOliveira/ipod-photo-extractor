@@ -1,0 +1,8 @@
+# Personal iPod data and extracted images
+*.ithmb
+Fotos_Extraidas_HD/
+Fotos_Extraidas_HD.rar
+
+# Python-generated files
+__pycache__/
+*.py[cod]
